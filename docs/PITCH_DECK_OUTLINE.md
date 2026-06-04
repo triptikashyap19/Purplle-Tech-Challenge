@@ -3,7 +3,7 @@
 ## Slide 1 — Title
 **Apex Store Intelligence**  
 Real-time offline retail analytics from CCTV  
-[Your name / team]
+Tripti Kashyap / Team 3
 
 ## Slide 2 — Problem
 - Online: every session tracked  
