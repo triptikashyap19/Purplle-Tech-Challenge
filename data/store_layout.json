@@ -1,0 +1,53 @@
+{
+  "stores": [
+    {
+      "store_id": "STORE_BLR_002",
+      "city": "Bangalore",
+      "name": "Apex Retail Koramangala",
+      "open_hours": {"start": "10:00", "end": "22:00", "timezone": "Asia/Kolkata"},
+      "cameras": [
+        {
+          "camera_id": "CAM_ENTRY_01",
+          "type": "entry_exit",
+          "clip_path": "CAM 1.mp4",
+          "entry_line": [[0.45, 0.35], [0.55, 0.35]],
+          "direction_in": "down"
+        },
+        {
+          "camera_id": "CAM_FLOOR_01",
+          "type": "floor",
+          "clip_path": "CAM 2.mp4",
+          "zones": [
+            {"zone_id": "SKINCARE", "polygon": [[0.1, 0.2], [0.45, 0.2], [0.45, 0.7], [0.1, 0.7]], "sku_zone": "MOISTURISER"},
+            {"zone_id": "FRAGRANCE", "polygon": [[0.55, 0.2], [0.9, 0.2], [0.9, 0.7], [0.55, 0.7]], "sku_zone": "PERFUME"},
+            {"zone_id": "MAKEUP", "polygon": [[0.3, 0.55], [0.7, 0.55], [0.7, 0.95], [0.3, 0.95]], "sku_zone": "LIPSTICK"}
+          ]
+        },
+        {
+          "camera_id": "CAM_BILLING_01",
+          "type": "billing",
+          "clip_path": "CAM 3.mp4",
+          "zones": [
+            {"zone_id": "BILLING", "polygon": [[0.2, 0.3], [0.8, 0.3], [0.8, 0.85], [0.2, 0.85]], "sku_zone": null}
+          ],
+          "queue_roi": [[0.15, 0.25], [0.85, 0.25], [0.85, 0.5], [0.15, 0.5]]
+        }
+      ],
+      "staff_uniform_hsv": {"lower": [100, 80, 80], "upper": [130, 255, 255]}
+    },
+    {
+      "store_id": "STORE_MUM_001",
+      "city": "Mumbai",
+      "name": "Apex Retail Bandra",
+      "open_hours": {"start": "10:00", "end": "22:00", "timezone": "Asia/Kolkata"},
+      "cameras": [
+        {"camera_id": "CAM_ENTRY_01", "type": "entry_exit", "clip_path": "CAM 4.mp4", "entry_line": [[0.45, 0.35], [0.55, 0.35]], "direction_in": "down"},
+        {"camera_id": "CAM_FLOOR_01", "type": "floor", "clip_path": "CAM 5.mp4", "zones": [
+          {"zone_id": "SKINCARE", "polygon": [[0.1, 0.2], [0.45, 0.2], [0.45, 0.7], [0.1, 0.7]], "sku_zone": "MOISTURISER"},
+          {"zone_id": "BILLING", "polygon": [[0.55, 0.3], [0.9, 0.3], [0.9, 0.85], [0.55, 0.85]], "sku_zone": null}
+        ]}
+      ],
+      "staff_uniform_hsv": {"lower": [100, 80, 80], "upper": [130, 255, 255]}
+    }
+  ]
+}

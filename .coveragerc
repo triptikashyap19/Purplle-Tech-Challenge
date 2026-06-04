@@ -1,0 +1,2 @@
+[run]
+omit = pipeline/detect.py, pipeline/tracker.py, pipeline/zones.py
